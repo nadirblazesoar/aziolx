@@ -1,0 +1,50 @@
+{
+  "name": "@polyroot/strategy",
+  "version": "1.14.2",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    },
+    "./sandbox-rpc": {
+      "types": "./dist/sandbox-rpc.d.ts",
+      "import": "./dist/sandbox-rpc.js",
+      "require": "./dist/sandbox-rpc.js"
+    },
+    "./sandbox-worker": {
+      "types": "./dist/sandbox-worker.d.ts",
+      "import": "./dist/sandbox-worker.js",
+      "require": "./dist/sandbox-worker.js"
+    },
+    "./sandbox-supervisor": {
+      "types": "./dist/sandbox-supervisor.d.ts",
+      "import": "./dist/sandbox-supervisor.js",
+      "require": "./dist/sandbox-supervisor.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -w -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "eslint src",
+    "test": "node -e \"console.log('no package-scoped tests yet — see tests/pm')\"",
+    "test:unit": "node -e \"console.log('no package-scoped tests yet — see tests/pm')\"",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@polyroot/domain": "*",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@polyroot/tsconfig": "*",
+    "@types/node": "^20.19.0",
+    "@polyroot/data": "*",
+    "@polyroot/intelligence": "*",
+    "typescript": "^5.5.0"
+  }
+}

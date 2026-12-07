@@ -1,0 +1,31 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+
+# .gitignore for Polyroot
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*~
+# Ignore build artifacts
+build/
+dist/
+target/
+# Ignore dependency directories
+node_modules/
+vendor/
+# Ignore log files
+*.log
+# Ignore environment files
+.env
+.env.*
+# Ignore wallet keystore (user's private keys)
+keystore.json
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+.turbo/
+# Coverage + local tool artifacts (never committed)
+coverage/
+.codebase-memory/
+.worktrees/
